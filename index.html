@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Morse Code to English Converter</title>
+    <meta name="description" content="A premium Morse code to English translator with text-to-speech functionality.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="icon" href="favicon-32x32.png" type="image/x-icon">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fa-solid fa-satellite-dish"></i> Morse Translator</h1>
+            <p>Convert Morse code to plain English instantly</p>
+        </header>
+
+        <main>
+            <div class="input-group">
+                <label for="morse-input">Morse Code</label>
+                <textarea id="morse-input"
+                    placeholder="Enter morse code here...&#10;Use spaces between letters (e.g. .... .)&#10;Use '/' for spaces between words (e.g. .... . / .-.. .-.. ---)"></textarea>
+            </div>
+
+            <div class="controls">
+                <button id="convert-btn"><i class="fa-solid fa-bolt"></i> Translate</button>
+                <button id="clear-btn" class="secondary"><i class="fa-solid fa-trash-can"></i> Clear</button>
+            </div>
+
+            <div class="output-group">
+                <label for="english-output">English Translation</label>
+                <textarea id="english-output" readonly placeholder="Translation will appear here..."></textarea>
+                <div class="action-buttons">
+                    <button id="speak-btn" class="icon-btn" title="Speak translation"><i
+                            class="fa-solid fa-volume-high"></i> Listen</button>
+                    <button id="copy-btn" class="icon-btn" title="Copy to clipboard"><i class="fa-solid fa-copy"></i>
+                        Copy</button>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
